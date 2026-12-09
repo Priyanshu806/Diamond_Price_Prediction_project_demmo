@@ -1,8 +1,0 @@
-pandas
-numpy
-scikit-learn
-flask
-seaborn
-matplotlib
-scikit-learn
--e .
