@@ -1,5 +1,11 @@
-pandas
-numpy
-seaborn
-flask
-#-e .
+Flask==3.1.2
+numpy==2.2.2
+pandas==2.2.3
+seaborn==0.13.2
+scikit-learn==1.6.1
+joblib==1.5.0
+gunicorn==27.0.1
+langgraph
+langchain-openai
+langchain-core
+python-dotenv
