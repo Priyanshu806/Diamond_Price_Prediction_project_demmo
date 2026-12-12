@@ -20,7 +20,6 @@ An AI-powered web application that predicts diamond prices using Machine Learnin
 - **Backend:** Flask
 - **Generative AI:** OpenAI API
 - **Agentic AI:** LangChain / Agent Tools
-- **Deployment:** Render
 - **Version Control:** Git & GitHub
 
 ## 🧠 Project Workflow
